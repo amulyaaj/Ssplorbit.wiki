@@ -4,7 +4,7 @@
 ### Flowchart for the screen
 
 |Actor|Movie|
-===|---
+---|---
 |Amitabh|Namak Halal|
 |Anil Kappor|Parinda|
 |Rishi Kappor|Karz|
